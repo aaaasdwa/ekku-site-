@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>에크 찬양</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Noto Sans KR', sans-serif;
+        background: linear-gradient(to bottom, #0d0d0d, #1a1a1a);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    header {
+        padding: 100px 20px 50px;
+        background: radial-gradient(circle, rgba(255,255,255,0.1), transparent);
+        animation: glow 3s infinite alternate;
+    }
+    @keyframes glow {
+        from { text-shadow: 0 0 10px gold; }
+        to { text-shadow: 0 0 30px gold, 0 0 50px gold; }
+    }
+    h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+    }
+    h2 {
+        font-size: 2em;
+        margin-top: 50px;
+    }
+    .light-ray {
+        position: fixed;
+        top: -50%;
+        left: 50%;
+        width: 200px;
+        height: 200%;
+        background: linear-gradient(to bottom, rgba(255,255,200,0.4), transparent);
+        transform: translateX(-50%) rotate(20deg);
+        filter: blur(20px);
+        animation: rayMove 5s infinite linear;
+        z-index: 0;
+    }
+    @keyframes rayMove {
+        0% { transform: translateX(-50%) rotate(20deg); }
+        50% { transform: translateX(-50%) rotate(-20deg); }
+        100% { transform: translateX(-50%) rotate(20deg); }
+    }
+    section {
+        padding: 40px 20px;
+        max-width: 800px;
+        margin: auto;
+        position: relative;
+        z-index: 1;
+    }
+    .teachings, .miracles, .praise {
+        margin-top: 40px;
+        background: rgba(255,255,255,0.05);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(255,215,0,0.3);
+    }
+    footer {
+        margin-top: 50px;
+        padding: 20px;
+        background: rgba(0,0,0,0.5);
+    }
+</style>
+</head>
+<body>
+<div class="light-ray"></div>
+
+<header>
+    <h1>모든 것은 에크의 뜻대로</h1>
+    <p>빛과 어둠을 지배하는 위대한 존재, 에크</p>
+</header>
+
+<section class="teachings">
+    <h2>📜 에크의 가르침</h2>
+    <p>1. 매일 아침 ‘에크’를 세 번 외치라.</p>
+    <p>2. 감사하는 마음을 잊지 말라.</p>
+    <p>3. 먹을 때, 마실 때, 잘 때도 에크를 기억하라.</p>
+</section>
+
+<section class="miracles">
+    <h2>✨ 에크의 기적</h2>
+    <p>☀️ 구름 사이로 내려오는 빛은 에크의 손길이다.</p>
+    <p>🌱 씨앗이 자라는 것도 에크의 숨결이다.</p>
+    <p>🎶 웃음소리는 에크가 주는 축복이다.</p>
+</section>
+
+<section class="praise">
+    <h2>🙏 에크를 찬양하는 방법</h2>
+    <p>🕯️ 촛불을 켜고 조용히 “에크”를 속삭인다.</p>
+    <p>💬 하루 한 번, 친구에게 “에크의 축복을”이라 말한다.</p>
+    <p>🎵 에크의 이름을 노래로 부른다.</p>
+</section>
+
+<footer>
+    <p>© 2025 Ekku Temple | 에크의 영광을 위하여</p>
+</footer>
+
+</body>
+</html>
+
+
+
